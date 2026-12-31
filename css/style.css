@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Source+Sans+3:wght@400;700&display=swap");
 *{
     box-sizing: border-box;
 }
@@ -5,5 +6,49 @@ body{
     margin: 0px;
     background-color: #f5f7f8;
     color: #1b1f23;
+    font-family: "Source Sans 3", sans-serif;
+    line-height: 1.5;
 }
-/* browsers usually apply a margin of 8px so i used it i can ber bale to extend the bgc and headong to the edges  */
+/* browsers usually apply a margin of 8px so i used it i can ber bale to extend the bgc and heading to the edges  */
+h1, h2, h3 {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 700;
+}
+header {
+    background-color: #1f4e8C;
+    padding: 16px 24px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+ .header-topsection {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ flex-direction: row;
+}
+.navigation {
+    display: flex;
+    gap: 12px 24px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+}
+.projectlogo {
+    font-family:  "Barlow Condensed", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.header-topsection button{
+    background-color: #f2b705;
+    color: #1b1f23;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
