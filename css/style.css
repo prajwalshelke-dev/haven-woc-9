@@ -1,0 +1,9 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0px;
+    background-color: #f5f7f8;
+    color: #1b1f23;
+}
+/* browsers usually apply a margin of 8px so i used it i can ber bale to extend the bgc and headong to the edges  */
