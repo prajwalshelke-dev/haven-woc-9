@@ -64,7 +64,6 @@ header a {
 }
 .description a {
 color: white;
-  text-decoration: none;
 }
 .description h1 {
     font-size: 48px;
@@ -83,17 +82,36 @@ color: white;
     flex-wrap: wrap;
     
 }
-.description-buttons a{
+.firstbutton, .secondbutton{
 padding: 12px 20px 12px 20px;
 background-color: #1f4e8c;
 color: #ffffff;
 border-radius: 6px;
 font-weight: 700;
+text-decoration: none;
 }
 /* first error i was not which i solved through finding a spelling mistake  */
 /* second error with allocating the target incorrectly the anchor tag */
 
-.description-buttons .firstbutton {
+.firstbutton {
     background-color: #f2b705;
     color: #1b1f23;
 }
+.secondbutton {
+    background-color: #1f4e8c;
+    color: white;
+}
+#drives{
+    padding: 48px 24px 48px 24px;
+}
+.drive-heading{
+    font-size: 36px;
+    margin: 0px 0px 24px 0px;
+}
+.search-filter{
+    display: flex;
+    align-items: center;
+    row-gap: 16px; column-gap: 16px;
+    margin-bottom: 32px;
+}
+
